@@ -1,0 +1,2 @@
+1. What are the proper permissions for the directories & files under /var/www ?
+- http://serverfault.com/questions/124800/how-to-setup-linux-permissions-for-the-www-folder
