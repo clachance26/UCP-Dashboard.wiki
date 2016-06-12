@@ -12,7 +12,8 @@ The first line changes the apache directory to be associated with the 'www-data'
 The second line recursively finds all directories, and changes the group permissions to read, write, and execute (with the sticky bit set)
 The third line recursively finds all files, and changes group permissions to read and write (again, with the sticky bit set)
 
-After
+*Mario's task:
+Check to make sure that using the www-data group is ok. An alternative would be to create a 'webmasters' group and add everyone there, but as it is I think this is a better solution over doing "sudo chmod a+rwx /var/www", because ANYBODY who gets access to the box will be able to read/write/execute stuff on the server.
 
 ***See
 - http://askubuntu.com/questions/46331/how-to-avoid-using-sudo-when-working-in-var-www for some good tips and security concerns
