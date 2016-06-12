@@ -8,9 +8,21 @@ sudo find /var/www/html -type d -exec chmod g=rwxs "{}" \;
 sudo find /var/www/html -type f -exec chmod g=rws "{}" \;
 =================================
 
-The first line changes the apache directory to be associated with the 'www-data' group. (certain permissions will be granted to any user who is a part of this group and in this directory)
+Explained:
+The first line changes the Apache directory to be associated with the 'www-data' group. (certain permissions will be granted to any user who is a part of this group and in this directory)
 The second line recursively finds all directories, and changes the group permissions to read, write, and execute (with the sticky bit set)
 The third line recursively finds all files, and changes group permissions to read and write (again, with the sticky bit set)
+
+
+Once you set the group, go ahead and add all pertinent users (including yourself) to the group:
+sudo adduser [existing-user] [existing-group]
+
+
+Testing:
+Run the command below. If the permissions were set and all commands executed successfully, you should not see any errors.
+composer create-project laravel/laravel=4.2.0 /var/www/html/newapp --prefer-dist
+
+You may delete the /newapp directory after successful creation, or keep it as a sandbox for testing.
 
 *Mario's task:
 Check to make sure that using the www-data group is ok. An alternative would be to create a 'webmasters' group and add everyone there, but as it is I think this is a better solution over doing "sudo chmod a+rwx /var/www", because ANYBODY who gets access to the box will be able to read/write/execute stuff on the server.
