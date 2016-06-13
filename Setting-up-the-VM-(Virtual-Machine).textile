@@ -6,7 +6,8 @@ This page assumes that either you are starting with a fresh build, or something 
 The purpose of this page is to provide a generic overview of how to set up the server, but assumes basic knowledge of how to (1) set up a Virtual Machine using either Virtual Box or VMWare (Workstation/Fusion for Windows/OSX, respectively) and (2) you know how to set up "snapshots" so that if you execute a bad command or have security issues, you can immediately reset to a known "state" of the machine.
 
 If you have issues with mcrypt (such as a failure on project creation and a message, "Mcrypt PHP extension required"), remove the failed project from your system. Then in Terminal...
-> sudo apt-get install php5-mcrypt
+$sudo apt-get install php5-mcrypt
+$sudo php5enmod mcrypt
 ...and try to create the project again using Composer. If you have additional issues, please see http://askubuntu.com/questions/460837/mcrypt-extension-is-missing-in-14-04-server-for-mysql for troubleshooting steps.
 
 //////////////////////
