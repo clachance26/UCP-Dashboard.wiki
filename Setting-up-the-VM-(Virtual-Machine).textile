@@ -16,6 +16,7 @@ $ php artisan serve
 
 Open up a web-browser (e.g. Mozilla Firefox) and in the address bar, type
 @localhost:8000@
+and a page with the text "You have arrived." should appear in the window.
 
 //////////////////////
 TODO: finish writing this wiki + add more pages as needed
