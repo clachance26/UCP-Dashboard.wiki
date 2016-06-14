@@ -10,6 +10,13 @@ $sudo apt-get install php5-mcrypt
 $sudo php5enmod mcrypt
 ...and try to create the project again using Composer. If you have additional issues, please see http://askubuntu.com/questions/460837/mcrypt-extension-is-missing-in-14-04-server-for-mysql for troubleshooting steps.
 
+Once the command has completed, and the project is set up, go ahead and do the following to go to the project's location and start the web service.
+$ cd /var/www/html/newapp
+$ php artisan serve
+
+Open up a web-browser (e.g. Mozilla Firefox) and in the address bar, type
+@localhost:8000@
+
 //////////////////////
 TODO: finish writing this wiki + add more pages as needed
 //////////////////////
