@@ -56,3 +56,6 @@ Important directories
 TEXT EDITORS
 nano (for beginners)
 vim (for those who want more)
+
+Need php, composer, (symfony, angular ?)
+http://stackoverflow.com/questions/2526085/how-do-i-upgrade-php-in-mac-os-x
